@@ -20,7 +20,7 @@ export const weatherAgent = new Agent({
 
       Use the weatherTool to fetch current weather data.
 `,
-  model: 'groq/llama-3.3-70b-versatile',
+  model: 'groq/llama-3.1-8b-instant',
   tools: { weatherTool },
   scorers: {
     toolCallAppropriateness: {
